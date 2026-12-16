@@ -7,7 +7,7 @@
 I'm a first-year CEDT student (Computer Engineering and Digital Technology) in Bangkok. Most of my projects start from a real problem: a shop that needed online orders, a school that needed room booking, my own struggle with Mandarin tones. I care about whether a thing actually works, so I test my models on data they have never seen, report the weak spots, and attack my own apps before anyone else does.
 
 - **Looking for:** a 2027 internship in software engineering, AI/ML or security
-- **Right now:** learning Chinese, and improving my deepfake detection experiments
+- **Right now:** improving my deepfake detection research, and tone signal project
 - **Languages:** Thai (native) · English (C1, EF SET) · Chinese (beginner)
 
 ---
